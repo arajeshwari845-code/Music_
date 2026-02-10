@@ -1,0 +1,98 @@
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    background: linear-gradient(to right, #FF0066, #161E54);
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* ===== MAIN HEADING ===== */
+h1 {
+    background-color: #fc06ef;
+    color: #f5f5ee;
+    padding: 22px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== SUB HEADINGS ===== */
+h2 {
+    color: #15c94e;
+    margin: 35px 0 18px;
+    padding-bottom: 6px;
+    border-bottom: 3px solid #1e1e2f;
+}
+
+h3 {
+    margin-top: 22px;
+    margin-bottom: 10px;
+    padding-left: 6px;
+    color: #0046FF;
+    border-left: 4px solid #D02752;
+}
+
+/* ===== AUDIO PLAYER ===== */
+audio {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== IMAGES ===== */
+img {
+    display: inline-block;
+    vertical-align: top;
+    margin: 25px 20px 20px 0;
+    padding: 10px;
+    background-color: #ffffff;
+    border: 2px solid #ddd;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== VIDEOS ===== */
+video {
+    display: inline-block;
+    vertical-align: top;
+    margin-bottom: 25px;
+    padding: 10px;
+    background-color: #000000;
+    border: 2px solid #333;
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(240, 248, 7, 0.35);
+
+}
+
+/* ===== PARAGRAPHS ===== */
+p {
+    background-color: #0cc5f3;
+    color: #000000;
+    padding: 22px;
+    margin-bottom: 35px;
+    border-left: 6px solid #0b0be7;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(239, 110, 4, 0.2);
+}
+
+/* ===== HORIZONTAL LINE ===== */
+hr {
+    margin: 45px 0;
+    height: 2px;
+    border: none;
+    background-color: #c9ea0a;
+    box-shadow: 0 2px 6px rgba(238, 7, 15, 0.859);
+}
